@@ -1,0 +1,86 @@
+[
+  {
+    "name": "John Keats",
+    "full_name": "John Keats",
+    "born": "31 October 1795",
+    "died": "23 February 1821",
+    "nationality": "English",
+    "period": "Romantic period",
+    "movements": [
+      "Romanticism"
+    ],
+    "poem_count": 29,
+    "forms": [
+      "Lyric poetry",
+      "Odes",
+      "Sonnets",
+      "Epics",
+      "Spenserian romance",
+      "Heroic couplets"
+    ],
+    "themes": [
+      "Beauty",
+      "Nature",
+      "Human desire and suffering",
+      "Classical myth and legend",
+      "Ideal love",
+      "Imaginative transcendence"
+    ],
+    "notable_poems": [
+      {
+        "title": "Ode on a Grecian Urn",
+        "in_corpus": true
+      },
+      {
+        "title": "Ode to a Nightingale",
+        "in_corpus": true
+      },
+      {
+        "title": "To Autumn",
+        "in_corpus": true
+      },
+      {
+        "title": "Lamia",
+        "in_corpus": true
+      },
+      {
+        "title": "The Eve of St. Agnes",
+        "in_corpus": false
+      },
+      {
+        "title": "Ode on Indolence",
+        "in_corpus": false
+      },
+      {
+        "title": "Ode to Psyche",
+        "in_corpus": true
+      },
+      {
+        "title": "Ode on Melancholy",
+        "in_corpus": true
+      }
+    ],
+    "summary": "John Keats was an English Romantic lyric poet, now ranked among the greatest lyric poets in English and best known for his odes, including “Ode on a Grecian Urn” and “Ode to a Nightingale”, and for the long poem Endymion. His verse is distinguished by vivid imagery, sensuous appeal and philosophical exploration through classical legend. Born in London, he lived for a time with his widowed grandmother at Edmonton and attended school at Enfield, where John and Charles Cowden Clarke encouraged his literary interests. Spenser awakened his poetic ambition, while Leigh Hunt introduced him to a liberal literary circle. Keats trained as a surgeon and worked at Guy’s Hospital, but found that its demands hindered his writing; after 1817 he devoted himself to poetry. Across sonnets, odes, Spenserian romance and Miltonic epic, he sought poetic wonder in beauty, nature, imaginative longing, and the desires and sufferings of the human heart. His extraordinary year of 1819 produced Lamia, “The Eve of St. Agnes”, the major odes and the Hyperion poems. Conservative reviewers attacked his early work, but his reputation rose after his death from tuberculosis in Rome at twenty-five, especially during the Victorian age; his influence extended to Tennyson and the Pre-Raphaelites.",
+    "sources": [
+      {
+        "name": "Encyclopaedia Britannica – John Keats",
+        "url": "https://www.britannica.com/biography/John-Keats",
+        "archived_url": "https://web.archive.org/web/2/https://www.britannica.com/biography/John-Keats"
+      },
+      {
+        "name": "Poetry Foundation – John Keats",
+        "url": "https://www.poetryfoundation.org/poets/john-keats"
+      },
+      {
+        "name": "BBC History – Historic Figures: John Keats",
+        "url": "https://www.bbc.co.uk/history/historic_figures/keats_john.shtml"
+      },
+      {
+        "name": "ThoughtCo – Biography of John Keats, English Romantic Poet",
+        "url": "https://www.thoughtco.com/biography-of-john-keats-poet-4797917",
+        "archived_url": "https://web.archive.org/web/2/https://www.thoughtco.com/biography-of-john-keats-poet-4797917"
+      }
+    ],
+    "further_reading": []
+  }
+]
