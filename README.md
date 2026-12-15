@@ -1,5 +1,7 @@
 # PoemTweet
 
+Buildmas 2026 Day 1
+
 A timeline of classic poetry, powered by PoetryDB. A companion to [VoidTweet](https://github.com/wildfellhall/voidtweet).
 
 - Discover two-to-four-line excerpts with original wording and line breaks.
